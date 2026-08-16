@@ -1,0 +1,17 @@
+{
+  "number": 287,
+  "name": "shell-deploy-forecast",
+  "title": "Shell Deploy Forecast",
+  "niche": "safe local deployment preflight",
+  "target_user": "DevOps learners",
+  "primary_skill": "Shell scripting",
+  "secondary_skills": "Forecast, validation, documentation, privacy-aware sample data",
+  "stack": "batch",
+  "kind": "batch",
+  "workflow": "fit a reproducible baseline trend to historical records for safe local deployment preflight.",
+  "input_data": "time-indexed records",
+  "expected_output": "forecast table and error metrics",
+  "uniqueness": "Domain shell-deploy addresses safe local deployment preflight; workflow forecast uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 29,
+  "workflow_index": 7
+}
